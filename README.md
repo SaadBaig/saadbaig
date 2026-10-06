@@ -7,8 +7,8 @@
 </h1>
 
 <p align="center">
-  Hey, I'm Saad 👋 — a security engineer who loves taking things apart to figure out how they really work.<br/>
-  I spend my time on offensive security, building open-source tools, and contributing to post-quantum cryptography and PKI.<br/>
+  Hey, I'm a security engineer who loves taking things apart to figure out how they really work.<br/>
+  I spend my time on offensive security, building open-source tools, and contributing to post-quantum cryptography and WebPKI.<br/>
 </p>
 
 <p align="center">
