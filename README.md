@@ -1,4 +1,4 @@
-<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/ddcad1e2-0d8d-4c6a-b9de-86cbf4cf6831" /><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003B00,100:00FF41&height=130" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003B00,100:00FF41&height=130" width="100%"/>
 
 <h1 align="center">
   <a href="https://git.io/typing-svg">
