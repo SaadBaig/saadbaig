@@ -21,7 +21,7 @@
   <tr>
     <td width="50%" valign="top">
 
-#### 🔐 [pqcscan](https://github.com/SaadBaig/pqcscan)
+#### 🔐 [PQCSCAN](https://github.com/SaadBaig/pqcscan)
 
 <a href="https://github.com/SaadBaig/pqcscan">
   <img src="https://raw.githubusercontent.com/SaadBaig/SaadBaig.Github.io/master/images/projects/pqcscan.webp" alt="pqcscan" width="100%"/>
