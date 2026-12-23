@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003B00,100:00FF41&height=130" width="100%"/>
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/ddcad1e2-0d8d-4c6a-b9de-86cbf4cf6831" /><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003B00,100:00FF41&height=130" width="100%"/>
 
 <h1 align="center">
   <a href="https://git.io/typing-svg">
@@ -54,7 +54,7 @@ Building a DDoS contest for DEFCON 34 using hacked Temu WiFi repeaters as a botn
 #### 🧪 [Pentesting-Methodology](https://github.com/SaadBaig/Pentesting-Methodology)
 
 <a href="https://github.com/SaadBaig/Pentesting-Methodology">
-  <img src="https://www.6dg.co.uk/wp-content/uploads/2021/11/cloud-firewall-service-scaled-1200x675.jpg" alt="Pentesting Methodology" width="100%"/>
+  <img src="https://www.offsec.com/app/uploads/2025/09/Red-Teaming-vs.-Penetration-Testing.png" alt="Pentesting Methodology" width="100%"/>
 </a>
 
 A structured, end-to-end testing methodology covering enumeration, exploitation, and post-exploitation. Evolved from handwritten notes into a repeatable workflow for real-world engagements.
