@@ -13,13 +13,13 @@
 
 <p align="center">
   <a href="https://saadbaig.dev">
-    <img src="https://img.shields.io/badge/_-0d1117?logo=firefox&logoColor=00FF41&style=flat-square" alt="" height="28"/>
+    <img src="https://img.shields.io/badge/_-0d1117?logo=firefox&logoColor=00FF41&style=flat-square" alt="" height="50"/>
   </a>
   <a href="https://www.linkedin.com/in/sudosaad/">
-    <img src="https://img.shields.io/badge/_-0d1117?logo=linkedin&logoColor=0A66C2&style=flat-square" alt="" height="28"/>
+    <img src="https://img.shields.io/badge/_-0d1117?logo=linkedin&logoColor=0A66C2&style=flat-square" alt="" height="50"/>
   </a>
   <a href="mailto:sudosaadbaig@gmail.com">
-    <img src="https://img.shields.io/badge/_-0d1117?logo=gmail&logoColor=D14836&style=flat-square" alt="" height="28"/>
+    <img src="https://img.shields.io/badge/_-0d1117?logo=gmail&logoColor=D14836&style=flat-square" alt="" height="50"/>
   </a>
 </p>
 
