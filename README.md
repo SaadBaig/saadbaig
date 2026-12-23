@@ -1,5 +1,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003B00,100:00FF41&height=130" width="100%"/>
 
+<p align="center">
+  Hey, I'm a security engineer who loves taking things apart to figure out how they really work.<br/>
+  I spend my time on offensive security, building open-source tools, and contributing to post-quantum cryptography and WebPKI.<br/>
+</p>
+
 <h1 align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=40&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=1000&cursor=true&lines=Saad+Baig;Security+Engineer;Attacking+%26+Securing+the+Digital+World" alt="Typing SVG" />
@@ -8,7 +13,7 @@
 
 <p align="center">
   <a href="https://saadbaig.dev">
-    <img src="https://cdn.simpleicons.org/firefox/00FF41" alt="Portfolio" height="30"/>
+    <img src="https://cdn.simpleicons.org/firefox/00FF41" alt="Portfolio" height="15"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sudosaad/">
@@ -16,7 +21,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="mailto:sudosaadbaig@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/D14836" alt="Email" height="30"/>
+    <img src="https://cdn.simpleicons.org/gmail/D14836" alt="Email" height="15"/>
   </a>
 </p>
 
