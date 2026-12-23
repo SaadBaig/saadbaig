@@ -7,8 +7,7 @@
 </h1>
 
 <p align="center">
-  Hey, I'm a security engineer who loves taking things apart to figure out how they really work.<br/>
-  I spend my time on offensive security, building open-source tools, and contributing to post-quantum cryptography and WebPKI.<br/>
+  Security engineer in a superposition of offensive security, cloud infrastructure, and quantum computing — collapses into a CTF engineer around August.<br/>
 </p>
 
 <p align="center">
