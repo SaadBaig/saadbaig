@@ -21,8 +21,6 @@
   <tr>
     <td width="50%" valign="top">
 
-#### 🔐 [PQCSCAN](https://github.com/SaadBaig/pqcscan)
-
 <a href="https://github.com/SaadBaig/pqcscan">
   <img src="https://raw.githubusercontent.com/SaadBaig/SaadBaig.Github.io/master/images/projects/pqcscan.webp" alt="pqcscan" width="100%"/>
 </a>
@@ -31,8 +29,6 @@ A TLS scanner that performs full end-to-end handshakes to verify real Post-Quant
 
 </td>
     <td width="50%" valign="top">
-
-#### 💥 [DEFCON 34 (2026) DDOS CTF](https://github.com/SaadBaig/DDoSing-DEFCON-2026)
 
 <a href="https://github.com/SaadBaig/DDoSing-DEFCON-2026">
   <img src="https://raw.githubusercontent.com/SaadBaig/SaadBaig.Github.io/master/images/projects/ddos.webp" alt="DDoSing DEFCON" width="100%"/>
@@ -45,8 +41,6 @@ Building a DDoS contest for DEFCON 34 using hacked Temu WiFi repeaters as a botn
   <tr>
     <td width="50%" valign="top">
 
-#### 🧪 [Pentesting-Methodology](https://github.com/SaadBaig/Pentesting-Methodology)
-
 <a href="https://github.com/SaadBaig/Pentesting-Methodology">
   <img src="https://computerone.com.au/wp-content/uploads/2020/02/Penetration-Testing-Main.jpg" alt="Pentesting Methodology" width="100%"/>
 </a>
@@ -55,8 +49,6 @@ A structured, end-to-end testing methodology covering enumeration, exploitation,
 
 </td>
     <td width="50%" valign="top">
-
-#### 🎯 [Hack The Box CPTS](https://github.com/SaadBaig/Hack-the-Box-CPTS)
 
 <a href="https://github.com/SaadBaig/Hack-the-Box-CPTS">
   <img src="https://www.hackthebox.com/hubfs/Imported_Blog_Media/lv58zP0Nc1rigRR47QTY0v21HfHBkBGe-1.jpg" alt="CPTS" width="100%"/>
