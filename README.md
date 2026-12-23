@@ -27,7 +27,7 @@
   <img src="https://raw.githubusercontent.com/SaadBaig/SaadBaig.Github.io/master/images/projects/pqcscan.webp" alt="pqcscan" width="100%"/>
 </a>
 
-Fork of [Anvil Secure's pqcscan](https://github.com/anvilsecure/pqcscan). A TLS scanner that performs full end-to-end handshakes to verify real Post-Quantum Cryptography support — catching downgrade attacks that basic scanners miss.
+A TLS scanner that performs full end-to-end handshakes to verify real Post-Quantum Cryptography support — catching downgrade attacks that basic scanners miss.
 
 </td>
     <td width="50%" valign="top">
