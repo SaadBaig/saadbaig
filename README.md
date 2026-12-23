@@ -7,19 +7,16 @@
 </h1>
 
 <p align="center">
-  Hey, I'm a security engineer who loves taking things apart to figure out how they really work.<br/>
-  I spend my time on offensive security, building open-source tools, and contributing to post-quantum cryptography and WebPKI.<br/>
-</p>
-
-<p align="center">
   <a href="https://saadbaig.dev">
-    <img src="https://img.shields.io/badge/Portfolio-saadbaig.dev-00FF41?style=for-the-badge&logo=firefox&logoColor=white&labelColor=0d1117" alt="Portfolio"/>
+    <img src="https://cdn.simpleicons.org/firefox/00FF41" alt="Portfolio" height="30"/>
   </a>
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sudosaad/">
-    <img src="https://img.shields.io/badge/LinkedIn-sudosaad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/>
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" height="30"/>
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:sudosaadbaig@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sudosaadbaig@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"/>
+    <img src="https://cdn.simpleicons.org/gmail/D14836" alt="Email" height="30"/>
   </a>
 </p>
 
