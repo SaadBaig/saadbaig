@@ -32,7 +32,7 @@ Fork of [Anvil Secure's pqcscan](https://github.com/anvilsecure/pqcscan). A TLS 
 </td>
     <td width="50%" valign="top">
 
-#### 💥 [DEFCON 34 DDOS CTF (2026)](https://github.com/SaadBaig/DDoSing-DEFCON-2026)
+#### 💥 [DEFCON 34 (2026) DDOS CTF](https://github.com/SaadBaig/DDoSing-DEFCON-2026)
 
 <a href="https://github.com/SaadBaig/DDoSing-DEFCON-2026">
   <img src="https://raw.githubusercontent.com/SaadBaig/SaadBaig.Github.io/master/images/projects/ddos.webp" alt="DDoSing DEFCON" width="100%"/>
