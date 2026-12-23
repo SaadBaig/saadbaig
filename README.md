@@ -54,7 +54,7 @@ A structured, end-to-end testing methodology covering enumeration, exploitation,
   <img src="https://www.hackthebox.com/hubfs/Imported_Blog_Media/lv58zP0Nc1rigRR47QTY0v21HfHBkBGe-1.jpg" alt="CPTS" width="100%"/>
 </a>
 
-Writeups, lab notes, and walkthroughs as I work toward the Hack The Box Certified Penetration Testing Specialist certification.
+Writeups, lab notes, and walkthroughs as I work toward the Hack The Box Certified Penetration Testing Specialist (CPTS) certification.
 
 </td>
   </tr>
