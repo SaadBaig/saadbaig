@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://saadbaig.dev"><img src="https://raw.githubusercontent.com/SaadBaig/SaadBaig.Github.io/master/favicon.svg" alt="Portfolio" height="30"/></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sudosaad/"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%230A66C2&height=30" alt="LinkedIn" height="30"/></a>&nbsp;&nbsp;
-  <a href="mailto:sudosaadbaig@gmail.com"><img src="https://api.iconify.design/mdi/email.svg?color=%23D14836&height=30" alt="Email" height="30"/></a>
+  <a href="https://saadbaig.dev"><img src="https://raw.githubusercontent.com/SaadBaig/SaadBaig.Github.io/master/favicon.svg" alt="Portfolio" height="30"/></a>&nbsp;&nbsp;
+  <a href="mailto:sudosaadbaig@gmail.com"><img src="https://api.iconify.design/mdi/email.svg?color=%23D14836&height=30" alt="Email" height="30"/></a>&nbsp;&nbsp;
 </p>
 
 <table>
