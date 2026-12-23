@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://saadbaig.dev"><img src="https://raw.githubusercontent.com/SaadBaig/SaadBaig.Github.io/master/favicon.svg" alt="Portfolio" height="30"/></a>&nbsp;&nbsp;
+  <a href="https://saadbaig.dev"><img src="https://raw.githubusercontent.com/SaadBaig/SaadBaig.Github.io/master/favicon.svg" alt="Portfolio" height="10"/></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sudosaad/"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%230A66C2" alt="LinkedIn" height="50"/></a>&nbsp;&nbsp;
   <a href="mailto:sudosaadbaig@gmail.com"><img src="https://api.iconify.design/mdi/email.svg?color=%23D14836" alt="Email" height="50"/></a>
 </p>
