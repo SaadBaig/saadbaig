@@ -48,7 +48,7 @@ Building a DDoS contest for DEFCON 34 using hacked Temu WiFi repeaters as a botn
 #### 🧪 [Pentesting-Methodology](https://github.com/SaadBaig/Pentesting-Methodology)
 
 <a href="https://github.com/SaadBaig/Pentesting-Methodology">
-  <img src="https://www.offsec.com/app/uploads/2025/09/Red-Teaming-vs.-Penetration-Testing.png" alt="Pentesting Methodology" width="100%"/>
+  <img src="https://computerone.com.au/wp-content/uploads/2020/02/Penetration-Testing-Main.jpg" alt="Pentesting Methodology" width="100%"/>
 </a>
 
 A structured, end-to-end testing methodology covering enumeration, exploitation, and post-exploitation. Evolved from handwritten notes into a repeatable workflow for real-world engagements.
